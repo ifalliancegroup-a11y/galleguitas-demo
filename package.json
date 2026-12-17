@@ -1,0 +1,12 @@
+{
+  "name": "galleguitas-demo",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test src/accounts/balance.test.ts src/settlements/settlement.test.ts && node demos/galleguitas.mjs",
+    "build": "node demos/galleguitas.mjs --build"
+  }
+}
